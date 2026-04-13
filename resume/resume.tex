@@ -1,0 +1,265 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[1]{
+  \vspace{-7pt}\item[]
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} &
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-7pt}\item[]
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\huge \scshape Ayush Gupta} \\ \vspace{3pt}
+    \small \raisebox{-0.2\height}\faMapMarker\ Gurgaon-122018, India ~
+    \small \raisebox{-0.1\height}\faPhone\ +91 9899741300 ~ \href{mailto:ayush1000gupta@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{ayush1000gupta@gmail.com}} ~ 
+    \href{https://www.linkedin.com/in/ayush-gupta-09082002/}{\raisebox{-0.2\height}\faLinkedin\ \underline{LinkedIn}} ~
+    \href{https://github.com/AyushGupta235}{\raisebox{-0.2\height}\faGithub\ \underline{GitHub}} ~
+    \href{https://ayoos.notion.site/701d21d5cd0c4219a258ecd460c8afaf}{\raisebox{-0.2\height}\faGlobe\ \underline{Website}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Academic Profile}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {IIT (BHU), Varanasi}{2020 -- 2025}
+      {BTech + MTech (Integrated Dual Degree) in Mathematics and Computer Science}{CGPA: 9/10}
+    \resumeSubheading
+      {Amity International School, Gurgaon}{2020}
+      {CBSE Class XII}{97.2\%}
+    \resumeSubheading
+      {Amity International School, Gurgaon}{2018}
+      {CBSE Class X}{95.8\%}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Machine Learning Engineer}{Aug 2024 -- Present}
+      {Ema Unlimited}{}
+      \resumeSubSubheading{Intern (Aug 2024 -- Feb 2025) $\rightarrow$ Full-time (Jul 2025 -- Present). Building AI agents for document workflows to automate enterprise processes}
+      \resumeItemListStart
+        \resumeItem{\textbf{Source Highlighting System}: Shipped production system matching LLM-generated quotes to document sources (PDFs + OCR). Built fuzzy matching pipeline (RapidFuzz) + spatial outlier detection (DBSCAN) achieving \textbf{97\% hit rate}, preventing LLM hallucinations}
+        \resumeItem{\textbf{Payroll Data Extraction}: Fine-tuned Qwen VLM on multi-vendor formats (Dayforce, Paycom, Paylocity); achieved \textbf{95\%+ accuracy} per format. Built deterministic table parser achieving \textbf{90\%+ success}, deployed to production with \textbf{83\% row-level accuracy}}
+        \resumeItem{\textbf{Vendor Onboarding}: Benchmarked OCR approaches quantitatively (GPT-4o vs. Tesseract vs. Mistral-OCR); designed custom evaluation framework with permutation-invariant scoring; documented methodology for scaling}
+        \resumeItem{\textbf{Intern Highlights}: Built on-prem search agent (\textbf{94\% cost reduction}); architected document ETL pipelines; deployed Paragon workflows reaching \textbf{80\% of team}}
+        \resumeItem{\textbf{Technical Stack}: VLM fine-tuning (SFT), LLM-as-Judge evaluation, PyMuPDF, vLLM + flash attention, inference optimization, prompt engineering, production caching \& hybrid architectures}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Machine Learning Research}{May 2024 -- July 2024}
+      {Mastercard AI Garage}{}
+      \resumeSubSubheading{Research on sequential recommendation systems. Received PPO (Pre-Placement Offer) for exceptional performance}
+      \resumeItemListStart
+        \resumeItem{Developed a transformer-based recommendation model using \textbf{representation learning}, improving accuracy \textbf{3-5\%}}
+        \resumeItem{Devised a framework to capture user interests via \textbf{disentanglement} and behavior recurrence using \textbf{signal analysis}}
+        \resumeItem{Led exploratory data analysis, identifying bottlenecks and improving representativity via data sampling strategies}
+        \resumeItem{Filed a \textbf{patent} and \textbf{authored a research paper}, currently in \textbf{review for publication} at an ML conference}
+      \resumeItemListEnd
+    
+    % \resumeSubheading
+    %   {Venture Capital Intern}{Jan 2023 -- Jul 2023}
+    %   {Speciale Invest LLP}{}
+    %   \resumeSubSubheading{Mapped Generative AI and LLMs landscape for SaaS investment pipelines of a \$57M seed fund}
+    %   \resumeItemListStart
+    %     \resumeItem{Analyzed \textbf{MLOps} tools across modalities and functions, forecasting demand in \textbf{LLM observability}}
+    %     \resumeItem{Sourced \textbf{15+ startups} by contributing to thought-leadership with research driven publications - \href{https://medium.com/speciale-invest/future-of-foundation-models-40435b4b38f6}{\textcolor{blue}{Medium}}}
+    %     \resumeItem{Published \textbf{70+ page \href{https://bit.ly/specialegenai}{\textcolor{blue}{investment thesis}}} dissecting the AI industry and technical nuances of GenAI tech stack}
+    %   \resumeItemListEnd
+    
+    % \resumeSubheading
+    %   {Summer Intern}{May 2022 -- Jul 2022}
+    %   {EY-Parthenon}{}
+    %   \resumeSubSubheading{Mentor: Director of Strategy and Transactions, Private Equity Value Creation, EY-P}
+    %   \resumeItemListStart
+    %     \resumeItem{Developed value creation proposals and strategies to boost profitability and ROI for private equity clients}
+    %     \resumeItem{Tracked expiring patents to identify product-line expansion targets with \$1B+ TAM for domestic producers}
+    %     \resumeItem{Mitigated 30\% price volatility risk by identifying macroeconomic levers affect pharmaceutical value chain}
+    %   \resumeItemListEnd
+    
+    % \resumeSubheading
+    %   {Product Strategy}{May 2022 -- Jul 2022}
+    %   {AyuRythm}{}
+    %   \resumeSubSubheading{Assisted a seed-stage AI HealthTech startup in realignment of product strategy}
+    %   \resumeItemListStart
+    %     \resumeItem{Hypothesized a target customer switch from elderlies to health-conscious millennials to achieve market fit}
+    %     \resumeItem{Conducted 400+ user surveys to validate feature prioritisation towards mental health \& health tracking}
+    %     \resumeItem{Identified alternate revenue channels through development of Watch API to nullify user switching costs}
+    %   \resumeItemListEnd
+    
+    \resumeSubheading
+      {Machine Learning Research}{Nov 2021 -- Feb 2022}
+      {CWNU, South Korea}{}
+      \resumeSubSubheading{Under Prof Oh-Seol Kwon, Changwon National University, South Korea – \href{https://github.com/AyushGupta235/Joint-Super-Resolution-Object-Detection-Network}{\textcolor{blue}{Code Repository}} – \href{https://drive.google.com/file/d/1FPYQPfjzgNwOVGhkN6hTpybp66xoUZlE/view}{\textcolor{blue}{Research Article}}}
+      \resumeItemListStart
+        \resumeItem{Deployed a super-resolution module \textbf{enhancing image density by 16 times} to increase context for detection}
+        \resumeItem{Assembled the Super Resolution Generative Adversarial Net using PyTorch, constraining \textbf{17.95dB PSNR} noise}
+        \resumeItem{Achieved \textbf{0.79 mAP@0.5} on the high resolution images against \textbf{0.72 mAP@0.5 before super-resolution}}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Planning as Denoising: Neuro-Symbolic Diffusion for Interpretable Planning} $|$ \emph{MTech Thesis}}{}
+          \resumeItemListStart
+            \resumeItem{Designed \textbf{Symbolic Decision Diffuser (SDD)}, combining object-centric representations with diffusion models for interpretable planning under uncertainty}
+            \resumeItem{Built custom 3D drone navigation environment (30×30×5 grid) with symbolic state space; trained diffusion model via curriculum learning (\textbf{3-stage progressive complexity})}
+            \resumeItem{Achieved near-perfect constraint compliance and \textbf{outperformed BC, Decision Transformer, PPO}; extracted interpretable first-order logic rules from attention patterns}
+            \resumeItem{\emph{Tech:} PyTorch, Diffusion Models (DDPM), Transformers, Gymnasium, Symbolic AI — \href{https://github.com/AyushGupta235/planning-as-denoising}{\textcolor{blue}{GitHub}}}
+          \resumeItemListEnd
+      % \resumeProjectHeading
+      %     {\textbf{ShakespeareGPT} $|$ \emph{PyTorch, Apple M1 Silicon}}{} 
+      %     \resumeItemListStart
+      %       \resumeItem{Developed a miniature-GPT using multi-head self-attention, cross-attention modules coded from scratch}
+      %       \resumeItem{Trained the 1M parameter model for 5000 epochs on Shakespeare corpus locally on Apple M1 Silicon (MPS)}
+      %       \resumeItem{Generated new Shakespeare-like text using the model}
+      %     \resumeItemListEnd
+    %   \resumeProjectHeading
+    %       {\textbf{Kaggle Facial Keypoint Detection using EfficientNet} $|$ \emph{PyTorch, NumPy, Pandas, EfficientNet}}{} 
+    %       \resumeItemListStart
+    %         \resumeItem{Developed a PyTorch deep learning pipeline to identify facial features in Kaggle's Facial Keypoint Detection}
+    %         \resumeItem{Fine-tuned ensemble of EfficientNet modules for feature extraction and robust facial keypoint detection}
+    %         \resumeItem{Achieved 2.01 MSE, finishing among top 10 submissions in the event}
+    %       \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------POSITIONS OF RESPONSIBILITY-----------
+% \section{Positions of Responsibility}
+%   \resumeSubHeadingListStart
+%     \resumeSubheading
+%       {Business Club IIT(BHU)}{Jul 2022 -- Jul 2023}
+%       {President}{}
+%       \resumeItemListStart
+%         \resumeItem{Headed an inter-college Consulting Competition reaching 35k+ viewership and raising Rs.80k sponsorship}
+%         \resumeItem{Documented Casebook'22, a 180+ pages long compendium to assist students with case interview practice}
+%         \resumeItem{Established a student consulting network of 25+ members to solve industry-grade problems for start-ups}
+%       \resumeItemListEnd
+%   \resumeSubHeadingListEnd
+
+% %-----------TECHNICAL SKILLS-----------
+% \section{Technical Skills}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Languages \& Software}{: C/C++, \LaTeX, MATLAB, Python, MySQL, Azure} \\
+%      \textbf{Tools \& Libraries}{: PyTorch, Tensorflow, scikit-learn, Pandas, Matplotlib, Numpy, LangChain, OpenAI, Vector DB, Huggingface}
+%     }}
+%  \end{itemize}
+
+%-----------HONORS & ACHIEVEMENTS-----------
+\section{Honors \& Achievements}
+\begin{multicols}{2}
+  \begin{itemize}[leftmargin=0.05in, label={}]
+    \item{
+     \textbf{Debating, Leadership and Communication}
+     \resumeItemListStart
+        \resumeItem{\textbf{President of Business Club, IIT(BHU)} 2022-23, leading a student body of 200+ members}
+        \resumeItem{\textbf{Contingent Leader} of IIT (BHU) at \textbf{Inter IIT Tech Meet 13.0}, leading the team to \textbf{2 Gold Medals}}
+        \resumeItem{\textbf{Best Delegate} at Verve MUN 2.0 as Delegate of Russia at International Atomic Energy Agency}
+     \resumeItemListEnd
+     \textbf{Scholastic Achievements}
+     \resumeItemListStart
+        \resumeItem{\textbf{All India Rank 962} among 1.1 million in JEE-M}
+        \resumeItem{\textbf{All India Rank 1564} among 240k in JEE-A}
+        \resumeItem{\textbf{NTSE 2018} Scholarship (awarded by Govt. of India)}
+        \resumeItem{\textbf{KVPY SA, SX} Fellow (awarded by Govt. of India)}
+     \resumeItemListEnd
+     \textbf{Co-scholastic Achievements}
+     \resumeItemListStart
+        \resumeItem{\textbf{Gold Medallist}, Inter IIT Tech Meet 10.0 in Blue Yonder's Sustainable Supply-Chain}
+        \resumeItem{\textbf{All India Rank 15} in All India Economics Qualifier for \textbf{International Economics Olympiad 2019}}
+        % \resumeItem{Top 3\% among 797 participants in Wells Fargo IITM Finvent'22 National Finance Case Study Challenge}
+     \resumeItemListEnd
+    }
+  \end{itemize}
+\end{multicols}
+
+\end{document}
